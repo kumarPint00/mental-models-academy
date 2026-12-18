@@ -280,3 +280,8 @@ details p{margin-top:10px}
 .art[data-art="16"]{background-image:url('art3.webp');background-position:50% 100%}
 .art[data-art="17"]{background-image:url('art3.webp');background-position:100% 100%}
 .pagination{margin:1.5rem 0}.practice-checklist{display:grid;gap:12px;margin:22px 0;padding:16px;border:1px solid var(--line);border-radius:14px}.practice-checklist label{display:flex;align-items:flex-start;gap:10px;font-size:.9rem;line-height:1.55}.practice-checklist input{width:18px;height:18px;flex:none;accent-color:var(--accent);margin-top:3px}.sidebar{overflow-y:auto}.module-nav{min-height:36px}.lesson-nav-list{max-height:55vh;overflow:auto}.calendar{max-height:350px;overflow:auto}
+/* Keep long module labels from collapsing inside the scrollable sidebar. */
+.sidebar > *{flex-shrink:0}
+.module-nav{height:auto;min-height:38px;line-height:1.38;grid-template-columns:12px minmax(0,1fr) auto;align-items:center;padding:9px 7px}
+.module-nav span:nth-child(2){overflow-wrap:anywhere}
+.module-nav small{white-space:nowrap;font-variant-numeric:tabular-nums}
