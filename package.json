@@ -1,1 +1,13 @@
-{"name":"mental-models-academy","version":"2.0.0","private":true,"scripts":{"test":"node scripts/test.mjs","build":"npm test && node scripts/build.mjs","dev":"python3 -m http.server 8000 --directory public"},"engines":{"node":">=20"}}
+{
+  "name": "mental-models-academy",
+  "version": "2.0.0",
+  "private": true,
+  "scripts": {
+    "test": "node scripts/test.mjs && node --test tests/migrated-courses.test.cjs",
+    "build": "npm test && node scripts/build.mjs",
+    "dev": "python3 -m http.server 8000 --directory public"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
